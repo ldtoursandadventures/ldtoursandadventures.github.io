@@ -362,6 +362,15 @@ style="width:110px;height:110px;object-fit:contain;border-radius:50%;">
   <p>© 2026 LD Tours and Adventures. All rights reserved.</p>
   <p>Explore. Travel. Experience Kenya.</p>
 </footer>
+<script>
+function setLanguage(lang) {
+  document.querySelectorAll('[data-en]').forEach(function(el) {
+    const translation = el.getAttribute('data-' + lang);
+    el.textContent = translation || el.getAttribute('data-en');
+  });
 
+  document.documentElement.lang = lang;
+}
+</script>
 </body>
 </html>
